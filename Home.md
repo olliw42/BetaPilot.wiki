@@ -5,4 +5,4 @@ Please visit the STorM32 wiki on the topic, here http://www.olliw.eu/storm32bgc-
 For instructions on how to compile, please consult the README.md file in the respective branch:
 
 * BetaCopter: https://github.com/olliw42/BetaPilot/tree/BetaCopter4.0.5-v048-20201125
-* BetaPlane: https://github.com/olliw42/BetaPilot/blob/BetaPlane4.0.6-v048-20201125
+* BetaPlane: https://github.com/olliw42/BetaPilot/tree/BetaPlane4.0.6-v048-20201125
